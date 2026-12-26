@@ -2,7 +2,7 @@
 <modDesc descVersion="105">
     <author>Kwtch</author>
     <contributors>Original FS22 mod by GMNGjoy</contributors>
-    <version>1.0.0.3</version>
+    <version>1.0.0.4</version>
     
 <title>
     <en>Spawn Pallets Stacked Unofficial</en>
@@ -54,6 +54,13 @@ CHANGELOG v1.0.0.2:
 CHANGELOG v1.0.0.3:
 • Updated mod title and modDesc with Unofficial per original mod makers request
 
+CHANGELOG v1.0.0.4:
+• Pallets now also stack when unloaded from bale and pallet storages, including modded storages that use the game's storage system
+
+SUPPORT:
+Report problems here and attach your log.txt:
+https://github.com/Kwtsh/FS25_SpawnPalletsStackedUnofficial
+
 License: CC0 1.0 Universal
 
 CREDITS:
@@ -96,6 +103,13 @@ CHANGELOG v1.0.0.2:
 
 CHANGELOG v1.0.0.3:
 • Titel und Beschreibung der Mod wurden auf Wunsch der ursprünglichen Mod-Entwickler mit Inoffiziell aktualisiert.
+
+CHANGELOG v1.0.0.4:
+• Paletten werden jetzt auch beim Auslagern aus Ballen- und Palettenlagern gestapelt, auch bei Mod-Lagern, die das Lagersystem des Spiels nutzen
+
+SUPPORT:
+Melde Probleme hier und hänge deine log.txt an:
+https://github.com/Kwtsh/FS25_SpawnPalletsStackedUnofficial
 
 Lizenz: CC0 1.0 Universal
 
@@ -140,6 +154,13 @@ CHANGELOG v1.0.0.2:
 CHANGELOG v1.0.0.3:
 • Titre et description du mod mis à jour avec la mention Non officiel à la demande des créateurs du mod original
 
+CHANGELOG v1.0.0.4:
+• Les palettes s’empilent désormais aussi à la sortie des stockages de balles et de palettes, y compris les stockages moddés qui utilisent le système de stockage du jeu
+
+ASSISTANCE:
+Signalez les problèmes ici et joignez votre fichier log.txt :
+https://github.com/Kwtsh/FS25_SpawnPalletsStackedUnofficial
+
 Licence: CC0 1.0 Universal
 
 CRÉDITS:
@@ -154,5 +175,6 @@ Conversion FS25: Kwtch
     <extraSourceFiles>
         <sourceFile filename="SpawnPalletsStacked.lua" />
         <sourceFile filename="xmlConfigLoader.lua" />
+        <sourceFile filename="ObjectStorageStacking.lua" />
     </extraSourceFiles>
 </modDesc>
